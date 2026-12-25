@@ -46,14 +46,6 @@
   ],
   "upcoming": [
     {
-      "date": "2026-12-24",
-      "day": "Thursday",
-      "open": null,
-      "close": null,
-      "isClosed": true,
-      "isSpecial": true
-    },
-    {
       "date": "2026-12-25",
       "day": "Friday",
       "open": null,
@@ -96,6 +88,14 @@
     {
       "date": "2026-12-30",
       "day": "Wednesday",
+      "open": null,
+      "close": null,
+      "isClosed": true,
+      "isSpecial": true
+    },
+    {
+      "date": "2026-12-31",
+      "day": "Thursday",
       "open": null,
       "close": null,
       "isClosed": true,
